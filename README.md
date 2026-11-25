@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Looking for the latest Biblos?** This repository preserves the original **v1** Python / Streamlit + Chroma + `instructor-large` implementation. Active development and the live app ([biblos.app](https://www.biblos.app)) now live in the **v3** monorepo at **[dssjon/biblos.app](https://github.com/dssjon/biblos.app)** (zero-server Next.js on Vercel + `4.33 MB` `int8` contextual pericope index + Pericope BM25 + Voyage `rerank-3-lite` + Anthropic native Citations, along with the optional **v2** FastAPI/BGE backend in `fallback-api/`).
+
 # Biblos - Semantic Bible Search and Multi-Layered Analysis
 
 Biblos is a sophisticated tool for semantic search and in-depth analysis of Biblical texts, leveraging state-of-the-art NLP techniques and historical commentaries:
